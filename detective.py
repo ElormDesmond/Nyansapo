@@ -92,7 +92,7 @@ def main() -> None:
             "type": "caesar",
             "shift": 5,
             "encoded": "Yjxy nx sty ymj ifbs. Hmfy qtlx lty fqq.",
-            "expected": "Door is out the dawn. Chat logs got all.",
+            "expected": "Test is not the dawn. Chat logs got all.",
         },
         {
             "file": "file4",
